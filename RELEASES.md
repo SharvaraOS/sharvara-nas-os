@@ -2,6 +2,14 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.13 BETA
+
+*29 November 2026*
+
+- Storage: a new "Wipe disk" button makes a disk with old data usable in the pool wizard and for extra pools. It shows what is on the disk first and asks you to type the serial number. Disks that are in use, and old RAID, LVM or swap disks, are never offered.
+- HTTPS with your own domain: the Let's Encrypt client lego is updated from 5.6.0 to 5.8.1.
+- Texts: cloud sync names the storage it supports (S3-compatible, WebDAV, SFTP), and references to the old "Pool" menu now say "Storage".
+
 ## 2.3.12 BETA
 
 *29 November 2026*
