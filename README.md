@@ -1,3 +1,5 @@
+<p align="center"><img src="images/logo.png" alt="Sharvara NAS OS" width="440"></p>
+
 # Sharvara NAS OS
 
 A free NAS operating system on Debian: parity storage, backups, apps and virtual machines in one web dashboard.
