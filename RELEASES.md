@@ -41,6 +41,7 @@ Releases of the Early adopter profile, as shown in the dashboard. Versions befor
 
 - License added: Sharvara NAS OS is free to use, closed source. The text is in /usr/share/sharvara/LICENSE, the licenses of the libraries used in THIRD-PARTY-NOTICES.md next to it.
 - Includes the security fixes of 2.3.6. Coming from 2.3.5 or older: read those notes too. Dockge now only opens for an administrator who is signed in with two-step verification.
+
 The web server restarts: the dashboard is gone for a few seconds.
 
 ## 2.3.7 BETA · security
@@ -51,4 +52,5 @@ The web server restarts: the dashboard is gone for a few seconds.
 - Updates: BETA versions are now also offered on the Early adopter profile.
 - Preparation for longer validity of the update list and the plugin catalog.
 - Installation image: the temporary installer password no longer exists after installation, and downloads that go into the image are checked.
+
 The web server restarts: the dashboard is gone for a few seconds.
