@@ -2,6 +2,16 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.14 BETA
+
+*29 November 2026*
+
+- Fixed: switching SMB off, and switching some services on or off, failed with "Read-only file system".
+- Fixed: after switching SSH off, it could not be switched on again until the NAS was restarted.
+- Apps: the card of a running app now has an "Open" button to its web page. This includes apps that run on the network of the NAS itself, such as Home Assistant, Plex, Jellyfin and Omada, which had no link before. Apps you already installed get it too.
+- Apps: ports without a web page, such as SSH for Gitea, no longer get a link for apps from the app store.
+- For your own stacks you can name the web page with a label in the compose file, for example sharvara.webui: "8123".
+
 ## 2.3.13 BETA
 
 *29 November 2026*
