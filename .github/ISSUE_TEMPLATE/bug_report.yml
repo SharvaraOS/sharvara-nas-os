@@ -1,0 +1,53 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everything you write here is public.** Remove passwords, two-step verification codes, keys, e-mail addresses and
+        your public IP address from text, logs and screenshots. A security problem does not belong here: see the security policy.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Shown under System → Updates
+      placeholder: 2.3.12 BETA
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware
+      description: Processor, memory, disks, graphics card, or the virtual machine software you use
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Messages or logs
+      description: From the page itself or from System → Log, with private data removed
+      render: text
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Before you send
+      options:
+        - label: I removed private data from this report
+          required: true

@@ -1,0 +1,54 @@
+# Release notes
+
+Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
+
+## 2.3.12 BETA
+
+*29 November 2026*
+
+- Extra pools: while this tab was open, the page kept reloading the snapshot list and everything else without end, and filled the audit log. Fixed.
+- Notifications: "security update(s) available" no longer counts as new on the bell once those packages are installed (after the next search for updates), and "Restart needed" once the NAS has been restarted.
+
+## 2.3.11 BETA
+
+*29 November 2026*
+
+- Dashboard, data protection and cache page: files that stay on the cache (such as app data and VM disks) are no longer announced as waiting for the Mover or for SnapRAID.
+- Protection card: "cache only" folders of your own are now listed with what protects them. On a cache with only one disk they are shown as at risk, so the protection status can turn red after this update.
+- Notifications: the message about a new version no longer counts as new on the bell once that version is installed.
+
+## 2.3.10 BETA
+
+*28 November 2026*
+
+- Mover: much faster with many small files (about 20 times faster in a test with 3000 files). It now shows how many files it has copied so far.
+- Safety: after the nightly maintenance and the extra sync, the Mover did not see files that Samba, containers or virtual machines had open, and could remove the cache copy of such a file after the sync. It now sees them, and stops without removing anything if it cannot.
+- Maintenance: on a new pool with empty data disks the check (scrub) no longer reports a failure.
+- Storage: a mirrored cache or extra pool with disks of different sizes now shows the space that can really be used.
+
+## 2.3.9 BETA
+
+*28 November 2026*
+
+- Updates: the Early adopter profile will also offer stable versions, so testers move on to the stable version by themselves.
+- Updates: a list with an entry this system cannot use no longer blocks all other updates.
+- Installation image: the update profile of a new installation follows the kind of version of the image.
+- Includes the security fixes of 2.3.6. Coming from 2.3.5 or older: read those notes too.
+
+## 2.3.8 BETA
+
+*28 November 2026*
+
+- License added: Sharvara NAS OS is free to use, closed source. The text is in /usr/share/sharvara/LICENSE, the licenses of the libraries used in THIRD-PARTY-NOTICES.md next to it.
+- Includes the security fixes of 2.3.6. Coming from 2.3.5 or older: read those notes too. Dockge now only opens for an administrator who is signed in with two-step verification.
+The web server restarts: the dashboard is gone for a few seconds.
+
+## 2.3.7 BETA · security
+
+*28 November 2026*
+
+- Includes the security fixes of 2.3.6. Coming from 2.3.5 or older: read those notes too. Dockge now only opens for an administrator who is signed in with two-step verification.
+- Updates: BETA versions are now also offered on the Early adopter profile.
+- Preparation for longer validity of the update list and the plugin catalog.
+- Installation image: the temporary installer password no longer exists after installation, and downloads that go into the image are checked.
+The web server restarts: the dashboard is gone for a few seconds.
