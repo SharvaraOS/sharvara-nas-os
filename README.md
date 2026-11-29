@@ -9,7 +9,7 @@ A free NAS operating system on Debian: parity storage, backups, apps and virtual
 
 ## Download
 
-Get the installation image from the official download page: **https://api2.techhack.nl/sharvara-iso/**
+Get the installation image from the official download page: **https://sharvaraos.com/**
 Please link to that page instead of sharing the file.
 
 Latest release: **2.3.12 BETA** (29 November 2026). All changes are in the [release notes](RELEASES.md).
