@@ -20,6 +20,7 @@ Latest release: **2.3.12 BETA** (29 November 2026). All changes are in the [rele
 
 | You want to | Go to |
 |---|---|
+| Read how to install and use it | [Documentation](https://github.com/SharvaraOS/docs) |
 | Report a bug | [Issues → Bug report](https://github.com/SharvaraOS/sharvara-nas-os/issues/new?template=bug_report.yml) |
 | Suggest a feature | [Issues → Feature request](https://github.com/SharvaraOS/sharvara-nas-os/issues/new?template=feature_request.yml) |
 | Report a security problem | **Not in an issue.** See the [security policy](SECURITY.md) |
