@@ -2,6 +2,20 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.16 BETA
+
+*1 December 2026*
+
+- New: import a disk that already holds files, for example from Unraid, without formatting it (XFS or Btrfs). Go to Storage > Disks & array > "Import a disk with files". Parity protects the files only after the next sync. A parity disk is always formatted. Imported XFS disks have no snapshots or Previous Versions. Tested in a virtual machine, not with disks from a real Unraid system: keep a copy of anything you cannot lose.
+- Network cards keep their name when a card is added or removed: the NAS now recognises them by their MAC address. After the update the NAS rebuilds its boot image once.
+- Fixed: saving SSH keys under System > Settings > Access failed.
+- Fixed: after replacing a disk, adding or removing a disk failed until the NAS was restarted.
+- Replacing a disk: the preview now refuses a new disk that still has partitions (with a button to wipe it), and a second replacement until a sync has run.
+- Apps: the graphics card choice is now behind a button on the app card.
+- Snapshots: browsing, restoring and deleting now open right under the chosen snapshot.
+- GPU passthrough has now been tested with a GeForce GTX 1060.
+- System > GPU: a link to the NVIDIA driver profile when no NVIDIA card is recognised.
+
 ## 2.3.15 BETA
 
 *1 December 2026*
