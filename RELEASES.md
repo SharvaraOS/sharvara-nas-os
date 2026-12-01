@@ -2,6 +2,14 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.17 BETA
+
+*1 December 2026*
+
+- Fixed: in a virtual machine with a QXL graphics card (for example on TrueNAS, Proxmox or virt-manager) the screen could freeze and restarting the NAS then hung. Sharvara now turns the QXL driver off; a real computer is not affected.
+- This takes effect after the next restart: restart the NAS once after the update. If the screen is already frozen, that restart can hang too; stop and start the virtual machine instead.
+- On a TrueNAS virtual machine the screen kept working with the driver off and the NAS restarted normally again. The freeze itself could not be reproduced for testing.
+
 ## 2.3.16 BETA
 
 *1 December 2026*

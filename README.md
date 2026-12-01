@@ -14,7 +14,7 @@ A free NAS operating system on Debian: parity storage, backups, apps and virtual
 Get the installation image from the official download page: **https://sharvaraos.com/**
 Please link to that page instead of sharing the file.
 
-Latest release: **2.3.16 BETA** (1 December 2026). All changes are in the [release notes](RELEASES.md).
+Latest release: **2.3.17 BETA** (1 December 2026). All changes are in the [release notes](RELEASES.md).
 
 ## What this repository is for
 
