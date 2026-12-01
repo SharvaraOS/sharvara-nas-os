@@ -2,6 +2,18 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.15 BETA
+
+*1 December 2026*
+
+- New: GPU passthrough. Note: it has been tested with an emulated graphics card only, not yet with a real one.
+- Virtual machines: give a graphics card to a VM. First set the card aside under System > GPU, restart the NAS, then choose it under GPU in the VM. VT-d (Intel) or AMD-Vi (AMD) must be on in the BIOS.
+- Virtual machines: choose the number of virtual CPUs, cores and threads. CPU mode (Host Passthrough or Host Model) and CPU set are now in plain view. New VMs get one virtual CPU with several cores.
+- Virtual machines: choose fixed memory or balloon memory with a minimum and a maximum.
+- Fixed: a balloon VM stayed at its minimum memory instead of growing. For an existing balloon VM: with the VM off, open Edit and apply the offered change.
+- Virtual machines: new options "Hide from MSR" and "Ensure Display Device".
+- NVIDIA: an explanation of Secure Boot, and how to enroll the key of the driver, under the GPU pages.
+
 ## 2.3.14 BETA
 
 *29 November 2026*
