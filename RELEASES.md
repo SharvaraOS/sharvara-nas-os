@@ -2,6 +2,18 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.18 BETA
+
+*1 December 2026*
+
+- New: wipe the disk of an old RAID, LVM or swap. In the pool wizard, under Storage > Disks & array and under Storage > Extra pools, such a disk now gets a Wipe disk button, as long as nothing of it is in use. An LVM volume group that is switched on is switched off first, only when none of its volumes is mounted or open. Encrypted (LUKS) disks stay refused.
+- Fixed: adding or removing a disk that took longer than 30 seconds (a large or slow disk) failed and could leave a mount outside the pool. It now gets up to 100 seconds, and a failure is always rolled back properly.
+- Fixed: the optional step "a separate pool" at the end of the pool wizard did not offer the Wipe disk button when only disks with old data were left. The list of old disks no longer shows twice.
+- The dashboard now fits a phone: the menu opens with the menu button at the top left, and pages no longer run off the screen sideways (checked at 390 and 820 pixels wide).
+- Fixed: after a new installation on a virtual machine with a QXL graphics card, system messages appeared between the questions of the first start. This concerns new installations only.
+- New: bonding and VLANs under Settings > Network. Combine network cards into a bond (failover, LACP, balance-alb, balance-xor), make a VLAN on a card or a bond, and put a bridge for virtual machines on a card, a bond or a VLAN. A change to a bond or VLAN has 180 seconds to be confirmed, otherwise it is rolled back. LACP is not tested yet (it needs a switch that supports it); failover and the other modes, VLANs and a bridge on a VLAN were.
+- Fixed: the first card of a bond did not keep its name. The network files are now also written so that they survive a power cut right after a change; an unconfirmed change after a hard restart was sometimes not rolled back.
+
 ## 2.3.17 BETA
 
 *1 December 2026*
