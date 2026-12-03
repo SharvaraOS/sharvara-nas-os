@@ -2,6 +2,12 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.22 BETA
+
+*3 December 2026*
+
+- Improved: the Updates page has one "Check for updates" button, at the top. It checks Sharvara and the Debian, Docker and Caddy updates in one go. Before, there were three buttons, each checking only part of the list, so the overview could say "up to date" while a block below said "not checked yet". The overview now says "not checked yet" for a part that has not been checked.
+
 ## 2.3.21 BETA
 
 *3 December 2026*
