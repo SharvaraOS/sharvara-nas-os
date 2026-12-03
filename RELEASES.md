@@ -8,7 +8,6 @@ Releases of the Early adopter profile, as shown in the dashboard. Versions befor
 
 - New: Docker and Caddy are now only updated to versions that Sharvara has tested. Until now "Install updates" took whatever version the Docker or Caddy repository offered that day. Each Sharvara release now carries the tested versions, and the Updates page offers exactly those. A newer version appears after a later Sharvara update, once it has been tested. Debian's own updates (including the automatic security updates) work as before. If a NAS already has a newer version than the tested one, nothing is changed or downgraded.
 - New: put Docker or Caddy back after an update. Before an update the versions are written down; if one of them changed, the Updates page shows what changed and a "Put back" button, with a confirmation. The offer disappears by itself when the versions match again. Putting Docker back restarts its containers.
-- Maintenance: a tool for the build machine (tools/watch-deps.sh) reports when Docker, Caddy, Go or the interface libraries have a newer version or a known vulnerability, so we know when something can be tested and released.
 
 ## 2.3.19 BETA
 
