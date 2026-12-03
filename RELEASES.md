@@ -2,6 +2,25 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.20 BETA
+
+*3 December 2026*
+
+- New: Docker and Caddy are now only updated to versions that Sharvara has tested. Until now "Install updates" took whatever version the Docker or Caddy repository offered that day. Each Sharvara release now carries the tested versions, and the Updates page offers exactly those. A newer version appears after a later Sharvara update, once it has been tested. Debian's own updates (including the automatic security updates) work as before. If a NAS already has a newer version than the tested one, nothing is changed or downgraded.
+- New: put Docker or Caddy back after an update. Before an update the versions are written down; if one of them changed, the Updates page shows what changed and a "Put back" button, with a confirmation. The offer disappears by itself when the versions match again. Putting Docker back restarts its containers.
+- Maintenance: a tool for the build machine (tools/watch-deps.sh) reports when Docker, Caddy, Go or the interface libraries have a newer version or a known vulnerability, so we know when something can be tested and released.
+
+## 2.3.19 BETA
+
+*3 December 2026*
+
+- Fixed: a share on the ISO folder of the virtual machines became read-only after an ISO was uploaded on the VM page. The folder now keeps the same rights on every disk (also on the cache), the group may write, and nothing that was set before is taken away. This is repaired by itself for existing installations when the system starts.
+- Fixed: an ISO uploaded on the VM page could be read through a share, but not renamed, overwritten or deleted. It now belongs to the group "users", so SMB users can manage it.
+- New: delete an ISO on the VM page. A VM that has the ISO attached keeps it: the message names the VM. The confirmation also says what the next sync will see, because a large ISO on a small pool can be more than the limit of the Safety Engine.
+- New: tick several snapshots and remove them in one go, under Snapshots. "Select all automatic" leaves the manual ones alone.
+- The message for a folder name that is not allowed now says which characters are allowed (letters, digits, _ - and .). Adding a guest share with write access warns that guests can only write when the folder allows it for everybody.
+- Replication to a second NAS now has its own tab under Data protection, next to Snapshots, Rsync and Cloud sync. It used to sit at the bottom of the Snapshots page. Nothing about it changed: your settings and schedule stay as they were.
+
 ## 2.3.18 BETA
 
 *1 December 2026*
