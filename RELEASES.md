@@ -2,6 +2,13 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.21 BETA
+
+*3 December 2026*
+
+- New: "Everything at a glance" at the top of the Updates page. It shows whether Sharvara and the Debian, Docker and Caddy updates are up to date, and has one button, "Update everything". Sharvara goes first, because a new release can change which Docker and Caddy versions are offered; when it has restarted, the other updates are next. Each step keeps its own confirmation.
+- Fixed: the files that limit Docker and Caddy to the tested versions (added in 2.3.20) could only be read by the system itself. The system always installed the right versions, but "apt" typed by an ordinary user showed a different list. They are now readable by everyone.
+
 ## 2.3.20 BETA
 
 *3 December 2026*
