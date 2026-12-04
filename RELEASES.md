@@ -2,6 +2,16 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.24 BETA
+
+*4 December 2026*
+
+- New: iSCSI. Under Shares → iSCSI you can offer a volume as a disk to other computers (Linux, Windows, VMware). "New iSCSI volume" makes the volume and the target in one go; the volumes live on an extra pool. A target is never open to everyone: you name the clients that may connect (by their initiator name), and CHAP with a password is on by default (the password is shown only once). The write cache is on by default for speed; the switch "Safe writes" makes every write go to disk first, which is slower. The firewall has its own iSCSI service (port 3260, by default only your home networks). A target with a connected client cannot be deleted, and a pool that holds iSCSI volumes cannot be wiped.
+- New: a power button at the top right of the header, with Restart and Shut down. Each asks for confirmation and tells you what is running and will be interrupted: running tasks, virtual machines, connected iSCSI clients and a disk replacement. After a restart the page waits for the NAS and reloads itself when it is back.
+- Extra pools: the monthly Btrfs check now also checks every mounted extra pool, not only the main pool (a pool that is busy with something else is skipped, without an error). On the Snapshots page every extra pool has its own tab, and you can tick several snapshots and delete them at once.
+- Improved: taking a snapshot now shows up in the task list in the header, like a sync or a scrub, instead of a card that stayed on the page.
+- Improved: the Virtual machines page is calmer, with a card for disk images, a compact "Add VM" wizard and two columns.
+
 ## 2.3.23 BETA
 
 *4 December 2026*
