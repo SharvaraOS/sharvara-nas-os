@@ -2,6 +2,13 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.23 BETA
+
+*4 December 2026*
+
+- Virtual machines: you can now import a disk image. In the "Add VM" wizard, choose under Disk one of the .qcow2 files in the ISO folder (copy it there through the Isos share). Sharvara converts it to a new virtual disk in the background, with a progress bar and a Cancel button, and then creates the VM. The image file itself is not changed. A few things do not come along from the old machine: the UEFI boot entries (the VM may stop at the UEFI shell until you choose the same firmware as before), the MAC address, and VirtIO drivers for Windows (an imported Windows disk starts on SATA). Images with a backing file, a separate data file or encryption are refused.
+- Improved: on the Updates page, when everything is up to date the overview shows only "Everything is up to date." The lines about Sharvara, Debian, Docker and Caddy appear when there is something to update or nothing has been checked yet.
+
 ## 2.3.22 BETA
 
 *3 December 2026*
