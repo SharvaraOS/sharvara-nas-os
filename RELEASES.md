@@ -2,6 +2,15 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.25 BETA
+
+*5 December 2026*
+
+- New: two more ways to get notifications. Telegram: create a bot with @BotFather, enter its token and your chat ID under Settings → Notifications, and press the test button. Webhook: Sharvara sends a message to an address of your choice, for Home Assistant, Gotify, n8n or your own scripts; it carries a title, message, priority, severity, event type, host and time. The bot token, the webhook address and an optional Authorization header are kept secret, like the other passwords. Webhook addresses must be an IP address, not a name ending in .local.
+- New: the NAS now shows up under Network in Windows Explorer without any setup (WS-Discovery, the wsdd2 service). New installations have it; on an existing NAS it is installed during this update when the NAS can reach the internet. If that fails the update still completes, and you can install it later with "apt install wsdd2". The firewall service "Network discovery" now also covers the ports it needs.
+- Improved: on the iSCSI page, when there is no extra pool yet, the page now says so and has a button that takes you to Extra pools.
+- Improved: on the Tailscale plugin page the name is no longer shown twice in the heading, and the service statuses are readable ("starts at boot" instead of "enabled").
+
 ## 2.3.24 BETA
 
 *4 December 2026*
