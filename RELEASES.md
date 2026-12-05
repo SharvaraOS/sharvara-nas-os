@@ -2,6 +2,12 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.26 BETA
+
+*5 December 2026*
+
+- Fixed: on a NAS where you create the first storage pool (or switch file sharing back on), Windows network discovery (wsdd2) did not start until the next restart, so the NAS did not appear under Network in Windows Explorer. It now starts together with file sharing.
+
 ## 2.3.25 BETA
 
 *5 December 2026*
