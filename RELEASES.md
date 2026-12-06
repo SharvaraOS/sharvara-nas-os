@@ -2,6 +2,16 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.27 BETA · security
+
+*6 December 2026*
+
+- Security: the dashboard (sharvara-api, sharvara-gpud) now has its own directories (/run, /var/lib and /var/log/sharvara-web). Everything the dashboard process writes lives there; the directories of the system part can no longer be written, replaced or emptied by it, including the audit logs of the system. The update moves your dashboard accounts, sessions and history over by itself.
+- Security: tighter checks between the dashboard and the system part (who may connect, one-time claim PIN, symlinks, restoring settings, hashes), found in an independent code review.
+- Updates: safer and more robust. The release is written to disk before it counts, steps that hang are stopped after a limit, a damaged revocation list is refused, switching channels keeps the replay protection, migrations run in version order, a plugin with a damaged record can be removed, and unit files of plugins are read exactly like systemd reads them.
+- Storage: a pool or disk action that fails halfway puts the pool back as it was (including the mount points), removing a disk that is not mounted needs its name typed, the cache mover no longer writes to a disk that left the pool, disk replacement does not copy from a disk that is not mounted, and a long rebuild is no longer cut off after an hour.
+- Safety: the ransomware check now also counts new files (renamed encrypted copies) and does not spend its samples on videos and archives. A cache that is mounted but not trusted now raises a notification.
+
 ## 2.3.26 BETA
 
 *5 December 2026*
