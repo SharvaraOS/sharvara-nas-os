@@ -2,6 +2,14 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.28 BETA
+
+*6 December 2026*
+
+- Dashboard: the port of the dashboard can now be changed (Settings > Access > Dashboard port), and the redirect from http to https can be moved or turned off. Moving it frees ports 80 and 443 for apps such as a reverse proxy. The administration port and Dockge keep their ports. You confirm the change from the new address; if you do not, it rolls back by itself, also after a restart.
+- App store: PostgreSQL 18, MariaDB, Nginx Proxy Manager and ngrok are added.
+- Certificates: the Let's Encrypt client (lego) is updated to 5.9.0.
+
 ## 2.3.27 BETA · security
 
 *6 December 2026*
