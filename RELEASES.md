@@ -2,6 +2,13 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.30 BETA
+
+*8 December 2026*
+
+- Fix: the NVIDIA driver status was shown incorrectly.
+- Improvement: the daily update checks stay quiet when the NAS has no internet connection.
+
 ## 2.3.29 BETA
 
 *7 December 2026*
