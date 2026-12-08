@@ -2,6 +2,12 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.34 BETA
+
+*8 December 2026*
+
+- New: choose copy-on-write for the disk of a new virtual machine (automatic, on or off), also when importing a disk image.
+
 ## 2.3.33 BETA
 
 *8 December 2026*
