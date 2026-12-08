@@ -2,6 +2,12 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.31 BETA
+
+*8 December 2026*
+
+- Fix: Cloud sync, Rsync and Replication over SSH could fail to sign in on a new installation.
+
 ## 2.3.30 BETA
 
 *8 December 2026*

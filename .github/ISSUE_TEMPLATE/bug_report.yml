@@ -12,7 +12,7 @@ body:
     attributes:
       label: Version
       description: Shown under System → Updates
-      placeholder: 2.3.30 BETA
+      placeholder: 2.3.31 BETA
     validations:
       required: true
   - type: textarea
