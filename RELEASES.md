@@ -2,6 +2,13 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.33 BETA
+
+*8 December 2026*
+
+- New: choose how many snapshots are made per day (1 to every hour).
+- Improvement: the cloud sync log now shows when a large file is being checked.
+
 ## 2.3.32 BETA
 
 *8 December 2026*
