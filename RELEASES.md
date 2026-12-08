@@ -2,6 +2,12 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.35 BETA
+
+*8 December 2026*
+
+- Fix: opening the NAS by its name in Windows no longer fails on some networks.
+
 ## 2.3.34 BETA
 
 *8 December 2026*
