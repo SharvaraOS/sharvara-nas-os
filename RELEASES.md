@@ -2,6 +2,16 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.32 BETA
+
+*8 December 2026*
+
+- Fix: the last line of the web terminal was cut off.
+- Improvement: temperature warnings follow the limit the disk reports itself.
+- Improvement: the disk details show each disk of a mirror separately.
+- Improvement: old entries in a disk's error log no longer cause a warning.
+- Improvement: clearer advice with SMART warnings.
+
 ## 2.3.31 BETA
 
 *8 December 2026*
