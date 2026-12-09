@@ -2,6 +2,12 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.36 BETA
+
+*9 December 2026*
+
+- Fix: restarting or shutting down the NAS now cleanly releases iSCSI storage before the disks are unmounted.
+
 ## 2.3.35 BETA
 
 *8 December 2026*
