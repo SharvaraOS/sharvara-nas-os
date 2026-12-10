@@ -2,6 +2,12 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.37 BETA
+
+*10 December 2026*
+
+- Improvement: the Legacy driver option now also supports older NVIDIA cards such as the GTX 1060, so AI tools like Ollama can use the GPU.
+
 ## 2.3.36 BETA
 
 *9 December 2026*
