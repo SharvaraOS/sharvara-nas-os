@@ -2,6 +2,13 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.38 BETA
+
+*10 December 2026*
+
+- Fix: apps that use an NVIDIA graphics card could fail to start after a driver library update until the NAS was restarted. This is now handled automatically.
+- Fix: the NVIDIA persistence service now starts correctly.
+
 ## 2.3.37 BETA
 
 *10 December 2026*
