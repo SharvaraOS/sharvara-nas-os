@@ -2,6 +2,14 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.39 BETA
+
+*11 December 2026*
+
+- New: NVMe-oF. Give another computer a fast network disk from an extra pool, with a key per client. Under Shares.
+- Fix: turning NFS off no longer leaves a background service using a lot of processor time.
+- Fix: deleting an iSCSI volume while its pool is not mounted no longer leaves the file behind.
+
 ## 2.3.38 BETA
 
 *10 December 2026*
