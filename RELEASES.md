@@ -2,6 +2,16 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.40 RC · security
+
+*12 December 2026*
+
+- Security: system-wide hardening of disks and shares, the cache mover, replication between NAS systems, apps, plugins, updates and the web interface.
+- Improvement: updated the DNS validation component for Let's Encrypt certificates.
+- Fix: loading the protection overview while a sync or check starts no longer causes conflicts. SnapRAID now returns a clear message when it is busy.
+- Fix: a Docker component is now checked before it is updated, like the rest of the system.
+- Fix: the "Something wrong after the last update?" message no longer stays forever, and has an option to keep the installed update.
+
 ## 2.3.39 BETA
 
 *11 December 2026*
