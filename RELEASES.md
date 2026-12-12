@@ -2,6 +2,15 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.41 RC
+
+*12 December 2026*
+
+- Improvement: this maintenance release addresses status-reporting inaccuracies and improves logging behavior during SnapRAID parity synchronization tasks.
+- Improvement: cleaner system logging. Redundant error logging is suppressed while a sync operation is actively running, preventing log bloat and improving the readability of diagnostics.
+- Fix: false lock errors on startup. Starting a sync immediately after loading the dashboard no longer results in a "SnapRAID is already in use" error.
+- Fix: accurate job completion states. A sync process that fails to initialize is now properly marked as failed rather than completed.
+
 ## 2.3.40 RC · security
 
 *12 December 2026*
