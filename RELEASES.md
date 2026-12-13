@@ -2,6 +2,15 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.43 RC
+
+*13 December 2026*
+
+- Improvement: This release expands the app store with new apps, simplifies updating Sharvara from the Updates page and makes the Firewall page easier to navigate.
+- New: Expanded App Store: Added Ollama with Open WebUI for running AI language models on your own NAS, Stirling PDF and BentoPDF for working with PDF files, Actual Budget for personal finance and Linkwarden for saving and organizing links.
+- Improvement: One-Click Sharvara Updates: Updating Sharvara from the Updates page now takes a single action, from checking for the update through to the install confirmation.
+- Improvement: Organized Firewall Page: The Firewall settings are divided into tabs for services, plugin interfaces, custom rules and listening ports, while the apply controls remain visible on every tab.
+
 ## 2.3.42 RC
 
 *13 December 2026*
