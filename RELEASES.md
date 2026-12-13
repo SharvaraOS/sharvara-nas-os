@@ -2,6 +2,20 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.42 RC
+
+*13 December 2026*
+
+- Improvement: This release streamlines system update management, strengthens storage pool safeguards, and improves reliability across mirrored cache configurations and snapshot replication tasks.
+- Improvement: Streamlined Update Workflow: Consolidated Sharvara and system updates into a single trigger on the Updates page, with update history relocated to a dedicated view.
+- Improvement: Complete Mirrored Cache Visibility: Enhanced the cache overview interface to enumerate every individual disk within a mirrored cache pool.
+- Improvement: Faster Snapshot Replication Initialization: Optimized pre-flight scanning to significantly reduce startup latency when replicating folders with high snapshot counts.
+- Fixed: Safeguarded Active Pools: Added validation checks to block accidental removal of pools with associated shares.
+- Fixed: Mirrored Cache Reboot Recovery: Fixed a state-restoration bug where mirrored cache member disks were not properly reassembled following a system restart.
+- Fixed: Graceful Replication Termination: Ensured stopping or restarting a replication task cleanly terminates active processes so subsequent runs resume reliably.
+- Fixed: Transactional User, Group & Share Updates: Implemented full rollback handling when modifications to users, groups, or shares fail, preventing inconsistent configuration states.
+- Fixed: Reliable GPU Assignment for Apps: Fixed an error that prevented a GPU from being assigned to an app, such as Jellyfin.
+
 ## 2.3.41 RC
 
 *12 December 2026*

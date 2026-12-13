@@ -6,15 +6,15 @@ A free NAS operating system on Debian: parity storage, backups, apps and virtual
 
 ![The Sharvara dashboard](images/dashboard.webp)
 
-> **BETA.** This is a test version. It can contain errors that cause loss of data or an unreachable or insecure system. Keep
-> backups of everything you cannot afford to lose.
+> **Release candidate.** This version is nearly final, but it can still contain errors. Keep backups of everything you cannot
+> afford to lose.
 
 ## Download
 
 Get the installation image from the official download page: **https://sharvaraos.com/**
 Please link to that page instead of sharing the file.
 
-Latest release: **2.3.41 RC** (12 December 2026). All changes are in the [release notes](RELEASES.md).
+Latest release: **2.3.42 RC** (13 December 2026). All changes are in the [release notes](RELEASES.md).
 
 ## What this repository is for
 
