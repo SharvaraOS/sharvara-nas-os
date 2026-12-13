@@ -1,0 +1,45 @@
+title: "App request: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. Please search this category first: if the app is already requested, add a thumbs up there instead.
+        Apps are added by the maker of Sharvara, in a future release. There is no promise or date.
+  - type: input
+    id: app
+    attributes:
+      label: App name and website
+      placeholder: "Example: Navidrome, https://www.navidrome.org"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it do, and why would you run it on your NAS?
+    validations:
+      required: true
+  - type: input
+    id: image
+    attributes:
+      label: Link to the official Docker image or compose file
+      description: The project's own documentation is best.
+    validations:
+      required: true
+  - type: checkboxes
+    id: needs
+    attributes:
+      label: What does it need?
+      options:
+        - label: A GPU (video or AI)
+        - label: A database or another service next to it
+        - label: Access to the Docker socket or full host access (privileged)
+        - label: Ports below 1024
+  - type: checkboxes
+    id: check
+    attributes:
+      label: Before you send
+      options:
+        - label: I searched for this app in the app store and in this category
+          required: true
+        - label: The project is open source or free to self-host, and still maintained
+          required: true
