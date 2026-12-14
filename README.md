@@ -28,4 +28,5 @@ Latest release: **2.3.43 RC** (13 December 2026). All changes are in the [releas
 | See what changed | [Release notes](RELEASES.md) |
 
 Please write in English or Dutch. This repository holds **no source code**: Sharvara NAS OS is closed source and free to use under
-the [license agreement](LICENSE.md). Pull requests are therefore not accepted.
+the [license agreement](LICENSE.md); the licenses of the software made by others are in the
+[third-party notices](THIRD-PARTY-NOTICES.md). Pull requests are therefore not accepted.
