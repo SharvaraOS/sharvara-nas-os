@@ -12,7 +12,7 @@ body:
     attributes:
       label: Version
       description: Shown under System → Updates
-      placeholder: 2.3.43 RC
+      placeholder: 2.3.44 RC
     validations:
       required: true
   - type: textarea

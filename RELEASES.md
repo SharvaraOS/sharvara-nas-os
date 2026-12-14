@@ -2,6 +2,16 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.44 RC
+
+*14 December 2026*
+
+- Improvement: This release makes the GPU passthrough page clearer, introduces version 1.1 of the license agreement, adds more complete license information for the software included with Sharvara and corrects two app descriptions in the App Store.
+- Improvement: Clearer GPU Passthrough Page: The texts on the GPU page are clearer and use consistent wording, and when a graphics card shares an IOMMU group with another device, the message now names that device and suggests another PCIe slot.
+- Improvement: License Agreement 1.1: The agreement now names the copyright holder, explains how apps, containers, plugins and virtual machines made by others are treated, and describes how update checks and other outgoing connections work. The new version is announced on the download page and applies to this release and later ones.
+- Improvement: Complete License Information: The overview of the licenses of the software included with Sharvara now also covers Caddy, Docker, the firmware packages and the app icons.
+- Improvement: Clearer App Descriptions: The notes for Ollama with Open WebUI and for BentoPDF now only state what has been verified.
+
 ## 2.3.43 RC
 
 *13 December 2026*
