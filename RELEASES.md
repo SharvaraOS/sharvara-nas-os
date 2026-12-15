@@ -2,6 +2,18 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.46 RC
+
+*15 December 2026*
+
+- Improvement: Decouples web UI startup from container initialization to accelerate boot and shutdown times, consolidates multi-container applications into unified dashboard cards, and introduces Docker build cache pruning.
+- Improvement: Early Web UI Availability on Boot: Decoupled web interface initialization from the Docker daemon startup sequence. The dashboard is now reachable immediately after core OS boot, while the Docker view displays an active initialization state until the daemon is ready.
+- Improvement: Accelerated Shutdown & Console Service Telemetry: Resolved a 30-second shutdown stall caused by virtual machine lock contention. Replaced the shutdown splash screen with live service termination output on the local console for real-time diagnostics (the splash screen remains configurable via boot parameters).
+- Improvement: Coordinated Container Shutdown Lifecycle: Integrated application stack shutdown directly into the Docker daemon stop sequence to ensure concurrent, orderly container termination on reboot or power-off, with automatic restoration on boot. Manually restarting the Docker service now triggers a brief restart of running containers.
+- New: Unified Multi-Container Application Cards: Consolidated multi-service deployments (e.g., Immich server, machine learning, cache, and database containers) into a single application card displaying aggregate container status, web endpoints, update indicators, and lifecycle controls. Clicking a card exposes individual container states; cards now render in a dynamic column layout to eliminate vertical grid gaps.
+- New: Docker Build Cache Pruning: Added a build cache cleanup utility under Docker → Manage that calculates reclaimable storage prior to purging unused build layers while preserving existing images, containers, and persistent volumes.
+- Improvement: Reduced Omada Controller Stop Timeout: Lowered the default container stop timeout for new Omada Controller deployments from 60 seconds to 25 seconds to expedite system shutdowns; existing deployments retain their configured timeout.
+
 ## 2.3.45 RC
 
 *15 December 2026*
