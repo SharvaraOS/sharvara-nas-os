@@ -2,6 +2,18 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.45 RC
+
+*15 December 2026*
+
+- Improvement: This release introduces daily update checks for installed apps, streamlined per-app graphics card selection, optional removal of an app's own data together with the app, PhotoPrism in the App Store and a fix for the Immich startup problem.
+- New: Daily App Update Checks: Sharvara now checks the registries where your apps are published once a day, in the background, for newer versions, without downloading anything in advance. Apps with an update show an Update available badge and trigger a notification. You can switch the daily check off or run it right away with Check now.
+- New: Optional App Data Removal: When you remove an app you can now also delete its own configuration and database folders. The option is off by default. Before anything is removed, Sharvara shows exactly which folders will be deleted and how large they are, and you confirm by typing Delete. Your personal files, such as photos, videos and downloads, are never touched. This applies to apps installed from this release onward.
+- New: PhotoPrism in the App Store: Install PhotoPrism with its own database and automatically generated passwords to organize and search your photo library.
+- Improvement: Context-Aware Graphics Card Selection: The graphics card option is now only shown for apps that can use one, and only offers the makes that app supports. For Immich and Ollama, choosing a card automatically downloads the matching accelerated version of the app, and choosing none restores the standard version.
+- Improvement: Clearer Protection Card: On the dashboard, everything that is protected only by the mirrored cache is now grouped under a single heading, so genuine gaps in protection stand out immediately.
+- Fix: Immich Startup: Immich could not start because its database lacked a required extension. The App Store version now uses the database image that Immich requires and waits until it is ready before starting the app.
+
 ## 2.3.44 RC
 
 *14 December 2026*
