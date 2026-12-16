@@ -2,6 +2,15 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.47 RC
+
+*16 December 2026*
+
+- New: Per-App Settings & Secret Redaction: Cards of supported apps (currently ngrok) have a Settings action for post-deployment configuration adjustments; the token is not shown again after saving. (Applies to applications installed from this release onward.)
+- New: Hardened ngrok Tunnel Management: Added support for configuring public ngrok endpoints with an explicit confirmation prompt. A public address can only be saved with an authentication token filled in, and exposure of the management dashboard and reserved system ports is blocked automatically.
+- Improvement: Kernel Upgrades via "Update All": The Update All action now includes available Linux kernel updates while strictly preventing package removals to preserve system stability.
+- Fix: Stale Update List Entries: Resolved an issue where previously installed updates remained listed as pending in the update overview.
+
 ## 2.3.46 RC
 
 *15 December 2026*
