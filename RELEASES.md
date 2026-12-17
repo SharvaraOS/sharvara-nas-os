@@ -2,6 +2,15 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.48 RC
+
+*17 December 2026*
+
+- New: Disk Self-Tests in Storage UI: The Storage page now displays the latest test result, most recent extended self-test, and real-time progress for active tests per drive. Short and extended self-tests can be initiated or aborted manually. (Requires drive-level self-test support.)
+- New: Self-Test Health Monitoring & Recovery: Generates a notification if any drive goes more than seven days without a completed, passing self-test. Stale or interrupted test locks (e.g., following an unexpected power loss) are automatically cleared so scheduled runs resume reliably.
+- Improvement: Staggered Monthly Extended Self-Tests: Extended disk self-tests now run monthly on staggered days per drive rather than concurrently across all drives every week, reducing sustained array load. Custom user-defined schedules are preserved.
+- Fix: Unintended Maintenance on System Boot: Resolved an issue where storage maintenance tasks (sync and scrub) triggered automatically on every reboot. Maintenance now runs strictly on its configured schedule or when initiated manually.
+
 ## 2.3.47 RC
 
 *16 December 2026*
