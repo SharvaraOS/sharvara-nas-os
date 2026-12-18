@@ -2,6 +2,14 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.49 RC
+
+*18 December 2026*
+
+- Fix: Protection Card Initial State: Resolved an issue where the Protection dashboard card remained stuck on Being calculated indefinitely when no storage pool was configured.
+- Fix: Stale Protection Sync Metrics: The Protection card now displays an explicit status error when changes since the last sync cannot be verified, rather than displaying outdated figures.
+- Fix: Unmounted Disk Warnings on Protection Card: Added an explicit warning when a data or parity disk is unmounted, preventing the Protection card from falsely reporting All covered or flagging missing files as deleted.
+
 ## 2.3.48 RC
 
 *17 December 2026*
