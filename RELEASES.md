@@ -2,6 +2,17 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.50 RC
+
+*20 December 2026*
+
+New: Per-Share SMB Recycle Bin: Deleted files can now be retained per SMB share and restored directly from Shares → Recycle bin. Disabled by default; retained files are organized in per-user directories for 30 days (configurable), with total recycle bin usage per pool automatically capped below 50% of pool capacity.
+Change: Atomic Cross-Disk Moves on Cacheless Pools: On storage pools without a write cache, moving a file into a directory that exists only on another disk now performs an atomic rename rather than a copy-and-delete operation. Required for recycle bin support; applies to both new and existing pools.
+Improvement: Backup Task Exclusions: rsync and cloud backup tasks now automatically exclude SMB recycle bin directories.
+Improvement: Expanded VM Virtual Disk Limit: Increased the maximum number of virtual disks per virtual machine from 4 to 16.
+Security: Docker Engine 29.10.2 & containerd 2.4.3: Updates Docker Engine with BuildKit 0.35.2 security fixes (CVE-2026-147362 through CVE-2026-147369 and CVE-2026-148832) and patched Go networking libraries (CVE-2026-97044, CVE-2026-97047). containerd 2.4.3 updates runc to 1.5.3 and resolves image pull reliability issues.
+Improvement: Let's Encrypt DNS Client (lego 5.10.3): Updated lego to 5.10.3, resolving ZeroSSL authentication and account removal issues.
+
 ## 2.3.49 RC
 
 *18 December 2026*
