@@ -2,6 +2,24 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.51 RC
+
+*20 December 2026*
+
+Security: Recycle Bin Folder Protection: Each user's recycle bin directory is now pre-provisioned in advance, preventing one user from claiming another user's folder. Pre-existing claimed folders are automatically quarantined rather than reused.
+Security: Recycle Bin Removal Confirmation: Permanently deleting files or emptying a recycle bin now displays a summary of affected items first and requires password re-authentication if your session is not recent.
+Security: Recycle Bin Clock-Jump Safeguard: Forward system clock jumps no longer trigger immediate bulk deletion of recycle bin contents. Retention cleanup now tracks actual elapsed time and emits a notification if abnormal clock drift is detected.
+Security: Firewall Fallback Protection: Corrupted firewall configurations no longer leave the NAS unprotected after a reboot. The system now falls back to the default firewall ruleset and logs the underlying cause.
+Security: App Settings & Update Check Isolation: The web interface can no longer read raw application settings or authentication tokens. Additionally, the app update checker now executes with restricted privileges and no longer downloads container images.
+Fix: Firewall Rule Enforcement on Active Connections: Newly applied firewall rules now terminate matching established connections and apply directly to container-published ports. Outbound traffic initiated by the NAS itself remains unaffected.
+Fix: IPv4-Mapped IPv6 CIDR Parsing: Ranges specified in IPv4-mapped IPv6 notation (e.g., ::ffff:10.0.0.0/104) are now properly evaluated as their corresponding IPv4 subnets.
+Fix: App Update Check Reliability: Prevented the update check from running post-update when disabled, isolated unresponsive registries so they no longer stall checks for other apps, and resolved notification failures caused by oversized message payloads.
+Fix: Post-Update Health Check Log Noise: Resolved an issue where the post-update health check triggered false unauthorized access warnings in the system log.
+Improvement: Firewall Listening Tab Visibility: Container-published ports now explicitly display which networks or hosts are permitted to reach them.
+Improvement: Firewall Warnings & Audit Logging: Added a warning when a rule exposes a port publicly, updated the audit log to specify exact changes made, and clarified in the help text that custom rules do not apply to traffic from local containers or virtual machines.
+Improvement: Recycle Bin Restore Preview: Restoring an entire user folder now previews the destination paths beforehand and lists any missing parent directories that were recreated afterward.
+Improvement: Recycle Bin Cleanup Efficiency: Purging large recycle bins now operates with a bounded, fixed memory footprint and automatically removes orphaned empty folders not linked to any account.
+
 ## 2.3.50 RC
 
 *20 December 2026*
