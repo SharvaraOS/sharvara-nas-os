@@ -7,4 +7,4 @@ Report it privately: open the [Security tab](https://github.com/SharvaraOS/sharv
 
 Include the version, what you did and what happened. Do not send passwords, two-step verification codes or private keys.
 
-While Sharvara NAS OS is a release candidate, only the latest release gets fixes.
+Only the latest release gets fixes.

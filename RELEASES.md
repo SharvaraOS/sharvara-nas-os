@@ -2,22 +2,48 @@
 
 Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
 
+## 2.3.52 STABLE
+
+*21 December 2026*
+
+This is the first stable release of Sharvara NAS OS.
+
+Security: Re-Authentication for Exposure Changes: Disabling the firewall, exposing a service publicly, allowing external (non-LAN) addresses, or assigning a public address or token to an app now requires password re-authentication if your session is not recent.
+
+Security: Purge of Superseded App Secrets: Previous secret values are now permanently discarded rather than retained when updating an application's configuration.
+
+Fix: Premature Change Confirmation Safeguard: When modifying network, firewall, access, or domain settings, the Confirm button now remains disabled until the new configuration is actively applied, preventing automatic rollback safeguards from being bypassed by confirming too early.
+
+Improvement: Stable Update Channel: This update moves systems on Early Adopter to General once. To keep receiving release candidates, select Early Adopter again.
+
 ## 2.3.51 RC
 
 *20 December 2026*
 
 Security: Recycle Bin Folder Protection: Each user's recycle bin directory is now pre-provisioned in advance, preventing one user from claiming another user's folder. Pre-existing claimed folders are automatically quarantined rather than reused.
+
 Security: Recycle Bin Removal Confirmation: Permanently deleting files or emptying a recycle bin now displays a summary of affected items first and requires password re-authentication if your session is not recent.
+
 Security: Recycle Bin Clock-Jump Safeguard: Forward system clock jumps no longer trigger immediate bulk deletion of recycle bin contents. Retention cleanup now tracks actual elapsed time and emits a notification if abnormal clock drift is detected.
+
 Security: Firewall Fallback Protection: Corrupted firewall configurations no longer leave the NAS unprotected after a reboot. The system now falls back to the default firewall ruleset and logs the underlying cause.
+
 Security: App Settings & Update Check Isolation: The web interface can no longer read raw application settings or authentication tokens. Additionally, the app update checker now executes with restricted privileges and no longer downloads container images.
+
 Fix: Firewall Rule Enforcement on Active Connections: Newly applied firewall rules now terminate matching established connections and apply directly to container-published ports. Outbound traffic initiated by the NAS itself remains unaffected.
+
 Fix: IPv4-Mapped IPv6 CIDR Parsing: Ranges specified in IPv4-mapped IPv6 notation (e.g., ::ffff:10.0.0.0/104) are now properly evaluated as their corresponding IPv4 subnets.
+
 Fix: App Update Check Reliability: Prevented the update check from running post-update when disabled, isolated unresponsive registries so they no longer stall checks for other apps, and resolved notification failures caused by oversized message payloads.
+
 Fix: Post-Update Health Check Log Noise: Resolved an issue where the post-update health check triggered false unauthorized access warnings in the system log.
+
 Improvement: Firewall Listening Tab Visibility: Container-published ports now explicitly display which networks or hosts are permitted to reach them.
+
 Improvement: Firewall Warnings & Audit Logging: Added a warning when a rule exposes a port publicly, updated the audit log to specify exact changes made, and clarified in the help text that custom rules do not apply to traffic from local containers or virtual machines.
+
 Improvement: Recycle Bin Restore Preview: Restoring an entire user folder now previews the destination paths beforehand and lists any missing parent directories that were recreated afterward.
+
 Improvement: Recycle Bin Cleanup Efficiency: Purging large recycle bins now operates with a bounded, fixed memory footprint and automatically removes orphaned empty folders not linked to any account.
 
 ## 2.3.50 RC
@@ -25,10 +51,15 @@ Improvement: Recycle Bin Cleanup Efficiency: Purging large recycle bins now oper
 *20 December 2026*
 
 New: Per-Share SMB Recycle Bin: Deleted files can now be retained per SMB share and restored directly from Shares → Recycle bin. Disabled by default; retained files are organized in per-user directories for 30 days (configurable), with total recycle bin usage per pool automatically capped below 50% of pool capacity.
+
 Change: Atomic Cross-Disk Moves on Cacheless Pools: On storage pools without a write cache, moving a file into a directory that exists only on another disk now performs an atomic rename rather than a copy-and-delete operation. Required for recycle bin support; applies to both new and existing pools.
+
 Improvement: Backup Task Exclusions: rsync and cloud backup tasks now automatically exclude SMB recycle bin directories.
+
 Improvement: Expanded VM Virtual Disk Limit: Increased the maximum number of virtual disks per virtual machine from 4 to 16.
+
 Security: Docker Engine 29.10.2 & containerd 2.4.3: Updates Docker Engine with BuildKit 0.35.2 security fixes (CVE-2026-147362 through CVE-2026-147369 and CVE-2026-148832) and patched Go networking libraries (CVE-2026-97044, CVE-2026-97047). containerd 2.4.3 updates runc to 1.5.3 and resolves image pull reliability issues.
+
 Improvement: Let's Encrypt DNS Client (lego 5.10.3): Updated lego to 5.10.3, resolving ZeroSSL authentication and account removal issues.
 
 ## 2.3.49 RC
