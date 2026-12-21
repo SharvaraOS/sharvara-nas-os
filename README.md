@@ -6,9 +6,6 @@ A free NAS operating system on Debian: parity storage, backups, apps and virtual
 
 ![The Sharvara dashboard](images/dashboard.webp)
 
-> **This pre-release build is feature-complete but may still contain undiscovered issues.** Maintain up-to-date backups of all
-> critical data before upgrading.
-
 ## Download
 
 Get the installation image from the official download page: **https://sharvaraos.com/**
