@@ -1,5 +1,15 @@
 # Release notes
 
+## 2.3.53 STABLE
+
+*24 December 2026*
+
+Fix: Snapshots Made Before App Updates: With automatic snapshots switched off, new snapshots made before an app update are now cleaned up too: after your maximum age, or after 30 days if none is set. You can delete older ones on the Snapshots page.
+
+Improvement: Recognisable Snapshots: New snapshots made before an app update are marked "app update" in the list.
+
+Fix: Update Notice After Updating Several Apps: "Update available" no longer stays behind when you update several apps at the same time.
+
 ## 2.3.52 STABLE
 
 *21 December 2026*
