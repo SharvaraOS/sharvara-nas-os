@@ -1,7 +1,5 @@
 # Release notes
 
-Releases of the Early adopter profile, as shown in the dashboard. Versions before the first one listed here were developer test versions.
-
 ## 2.3.52 STABLE
 
 *21 December 2026*
