@@ -1,5 +1,19 @@
 # Release notes
 
+## 2.3.54 STABLE
+
+*26 December 2026*
+
+New: Maintenance Tasks in Job Center: Nightly maintenance and extra sync runs now appear in the top job list while active. The extra sync is only listed when there are pending changes to synchronize. The job list retains up to 20 completed tasks for a maximum of two days.
+
+Improvement: Extra Sync Status & Timezone Formatting: The Maintenance page now indicates when an extra sync is running and displays the time of the last run in your local timezone.
+
+Fix: Overlapping Scheduled Maintenance Handling: When a scheduled sync or maintenance task triggers while another SnapRAID operation is already running, it is now cleanly skipped rather than logged as a failure.
+
+Improvement: Clearer App Update Action Label: Renamed the per-app Check for updates button to Download updates to accurately reflect that it also downloads the newer image version.
+
+Improvement: Update Progress Messaging: Refined the status message displayed while system services restart during an OS update.
+
 ## 2.3.53 STABLE
 
 *24 December 2026*
