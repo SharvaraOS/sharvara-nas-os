@@ -1,5 +1,15 @@
 # Release notes
 
+## 2.3.55 STABLE
+
+*28 December 2026*
+
+New: Disk Spindown: Spinning SATA disks can now be stopped after a chosen time without use, per disk, on the Storage page. SAS disks, SSDs and the system disk are not included.
+
+New: API Keys: Scripts and monitoring tools can now read the state of your NAS with a read-only key, made under Settings.
+
+Change: License 1.2: The source code of the web dashboard is now published as open source (AGPL-3.0).
+
 ## 2.3.54 STABLE
 
 *26 December 2026*

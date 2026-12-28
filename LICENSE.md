@@ -1,8 +1,8 @@
 # License
 
 ```text
-Sharvara NAS OS — License Agreement (freeware, closed source)
-Version 1.1
+Sharvara NAS OS — License Agreement (freeware)
+Version 1.2
 
 Copyright (c) 2026 techhack.nl, the Netherlands ("the copyright holder"). Contact: btdt1983@protonmail.com. All rights
 reserved.
@@ -14,12 +14,17 @@ use the Software.
    The Software means the parts of Sharvara NAS OS made by the copyright holder: its programs, the web dashboard, scripts,
    configuration, texts, artwork and plugins published by the copyright holder, in any form. Third-party components
    (sections 5 and 9) are not covered.
+   Source code that the copyright holder publishes separately under an open-source license, such as the source code of the web
+   dashboard, is available under that license. This agreement does not limit the rights which that license gives you to that
+   source code. The dashboard as included in the Software and its installation images remains covered by this agreement.
 
 2. What you may do
    You may, free of charge:
    a. install and use the Software on any number of machines that you own or manage, for private and for business use;
    b. make copies for your own backup and to install it on those machines;
-   c. change its settings and configuration files.
+   c. change its settings and configuration files;
+   d. replace the web dashboard on your own machines with a version you built from the source code that the copyright
+      holder published separately under an open-source license (section 1), at your own risk.
 
 3. What you may not do
    Without prior written permission you may not:
@@ -27,7 +32,7 @@ use the Software.
       official download instead);
    b. sell, rent, lease or sublicense it, include it in a product that you sell, or offer it to others as a paid or hosted
       service;
-   c. modify it or make derivative works of it, apart from section 2c;
+   c. modify it or make derivative works of it, apart from sections 2c and 2d;
    d. reverse engineer, decompile or disassemble it, except where the law allows this despite this restriction;
    e. remove or change copyright and license notices, or use the name "Sharvara" or its logo for something else.
 
