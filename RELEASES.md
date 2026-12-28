@@ -1,5 +1,21 @@
 # Release notes
 
+## 2.3.56 STABLE
+
+*28 December 2026*
+
+New: Unified Disk Details Window: Click any drive to view its details, health metrics, self-tests, and spindown status in a single window.
+
+New: Consolidated Disk Settings: The Storage page now lists all drives in one unified view with direct access to per-disk settings.
+
+New: SAS Link Diagnostics: For SAS drives, the disk window now displays link speed and error counters to help identify faulty cables or drive bays.
+
+Improvement: Spun-Down Disk State Persistence: Sleeping drives are now clearly labeled as asleep, and their last recorded metrics are preserved across service restarts.
+
+Fix: Web Terminal Stability: Resolved an issue where the web terminal could close immediately after opening.
+
+Change: Dashboard Component Updates: Updated underlying components of the web dashboard.
+
 ## 2.3.55 STABLE
 
 *28 December 2026*
