@@ -1,5 +1,25 @@
 # Release notes
 
+## 2.3.57 RC
+
+*29 December 2026*
+
+New: Controllers Plugin (Read-Only): Displays your RAID and HBA controllers along with their attached drives, without modifying controller configurations.
+
+New: Controller Temperature Monitoring & Alerts: Optional monitoring via the Controllers plugin adds temperature graphs under Reporting, a status panel on the Overview, and notifications for overheating or controller warnings. (Validated on HPE Smart HBA; LSI/Broadcom cards are not yet tested.)
+
+New: Extended Plugin UI Capabilities: Plugins can now render data tables and accept file uploads.
+
+New: Elevated Plugin System Permissions: Plugins can request full system privileges, requiring explicit confirmation by typing the plugin's name. Such plugins remain isolated from Sharvara and other plugin data—this safeguard protects against accidental mistakes rather than malicious plugins.
+
+Change: Overview Layout Refinements: Repositioned Disk I/O between storage health and disk health, allocated more horizontal space to disk usage next to network interfaces, and enabled scrolling for long lists.
+
+Fix: Automatic Spindown Wake-Loop Protection: Drives that repeatedly wake on their own are now kept running. The disk window now displays a counter of unexpected wake-ups without read/write activity.
+
+Fix: SAS Health Metric Retention: Prevented the last recorded health reading of a SAS drive from being lost while the disk is spinning up or spinning down.
+
+Fix: Sleeping Disk Status Display: Disk settings now accurately reports sleeping drives as asleep, including drives not directly spun down by Sharvara.
+
 ## 2.3.56 STABLE
 
 *28 December 2026*
